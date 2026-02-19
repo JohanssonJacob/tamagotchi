@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamagotchi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <h2>Adopt pets</h2>
+    <input id="name" placeholder="Name or empty for random" />
+    <select id="animal">
+        <option value="dog">Dog</option>
+        <option value="cat">Cat</option>
+        <option value="monkey">Monkey</option>
+        <option value="tiger">Tiger</option>
+    </select>
+    <button id="adoptBtn">Adopt</button>
+
+    <h2>Your pets</h2>
+    <div id="pets"></div>
+
+    <h2>Log</h2>
+    <div id="log"></div>
+
+    <script src="js/pet.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
